@@ -1,0 +1,5 @@
+gspread>=6.2.1
+google-auth>=2.63.7
+google-auth-oauthlib>=1.6.0
+google-auth-httplib2>=0.4.4
+Pillow>=13.0.0
