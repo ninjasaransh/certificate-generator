@@ -1,0 +1,8 @@
+build/
+dist/
+__pycache__/
+*.spec
+credentials.json
+token.json
+layout.json
+output/
